@@ -99,14 +99,18 @@ a {
     padding: 24.0px;
 }
 
-.Schrift {
-    text-align: center;
-    margin-top: 50px;
-}
-
 @media (max-width: 40em) {
-    .section{
-        grid-template-columns: repeat(2, auto);
+    .section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: stretch;
+        padding: 0 1em 1.25em;
+        gap: 1.25em;
+    }
+
+    .btn {
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
     }
 }
 

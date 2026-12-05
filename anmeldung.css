@@ -130,22 +130,8 @@ body {
     text-decoration: underline;
 }
 
-@media (max-width: 50em) {
 
-    .Login {
-        width: 80%;
-        max-width: 500px;
-        height: auto;
-        min-height: 650px;
-        box-sizing: border-box;
-    }
-
-    .Login .input-box {
-       padding: 7px;
-    }
-}
-
-@media (max-width: 30em) {
+@media (max-width: 40em) {
 
     .Login {
         width: 95%;

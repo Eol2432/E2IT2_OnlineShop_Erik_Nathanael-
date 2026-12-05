@@ -243,6 +243,32 @@ footer {
     padding: 20px;
 }
 
+@media (max-width: 50em) {
+
+    main {
+        grid-template-columns: 2fr 1fr;
+        gap: 1em;
+        padding: 1.25em;
+        align-items: stretch;
+    }
+
+    .warenkorb-produkt {
+        grid-template-columns: 5em minmax(0, 1fr) 5em;
+        gap: 0.5em;
+        padding: 0.75em;
+    }
+
+    .buch-bild {
+        width: 5em;
+        height: 7em;
+    }
+
+    .bestellung {
+        height: 100%;
+    }
+
+}
+
 @media (max-width: 30em) {
 
     .kopfzeile {
@@ -280,4 +306,5 @@ footer {
     .buch-menge {
         grid-column: 1 / -1;
     }
+
 }

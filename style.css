@@ -301,3 +301,128 @@ footer {
     text-align: center;
     padding: 12px;
 }
+
+@media (max-width: 40em) {
+
+    .kopfzeile {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 1em;
+        padding: 1em;
+    }
+
+    .kopf-links {
+        display: flex;
+        justify-content: center;
+        gap: 1em;
+    }
+
+    .kopfzeile a {
+        margin-left: 0;
+    }
+
+    .startbereich {
+        grid-template-columns: 1fr;
+        gap: 2em;
+        margin: 1em;
+        padding: 2em;
+    }
+
+    .startbereich img {
+        height: 18em;
+    }
+
+    .start-text h2 {
+        font-size: 2em;
+    }
+
+    .vorteile {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 1em;
+        gap: 1em;
+    }
+
+    .shop-bereich {
+        margin: 1em;
+        padding: 2em;
+    }
+
+    .lesen {
+        margin: 1em;
+        padding: 2em;
+    }
+
+    .informationen {
+        grid-template-columns: 1fr;
+        gap: 2em;
+        padding: 2em;
+    }
+
+    .service {
+        margin: 1em;
+        padding: 2em;
+        gap: 1em;
+    }
+}
+
+@media (max-width: 30em) {
+
+    .kopf-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .kopf-links a {
+        text-align: center;
+        margin: 0;
+    }
+
+    .werbung {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .startbereich {
+        margin: 1em;
+        padding: 1em;
+    }
+
+    .startbereich img {
+        height: 14em;
+    }
+
+    .vorteile {
+        grid-template-columns: 1fr;
+        margin: 1em;
+    }
+
+    .shop-bereich {
+        margin: 1em;
+        padding: 1em;
+    }
+
+    .lesen {
+        grid-template-columns: 1fr;
+        margin: 1em;
+        padding: 1em;
+    }
+
+    .lesen-bild {
+        font-size: 4em;
+    }
+
+    .informationen {
+        grid-template-columns: 1fr;
+        padding: 1em;
+    }
+
+    .service {
+        grid-template-columns: 1fr;
+        margin: 1em;
+        padding: 1em;
+    }
+
+    footer {
+        padding: 1em;
+    }
+}
