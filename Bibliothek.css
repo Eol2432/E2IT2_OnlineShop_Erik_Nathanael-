@@ -153,6 +153,14 @@ body {
     color: plum;
 }
 
+#up{
+    border-radius: 50%;
+
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+}
+
 @media (max-width: 700px) {
     .A1 {
         grid-template-columns: 100px minmax(auto, 1fr);

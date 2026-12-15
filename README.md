@@ -106,4 +106,5 @@
                     automatisch an kleiner Bildschirme anpassen (außer Konto und Warenkorb). Produktanzeigen wurden angepasst. Alle Produktanzeigen wurden ebenfalls progresiv gemacht. Bei den Produktanzeigen wurde ein Stern (oben rechts bei der Produktinformation) hinzugefügt, der mittels JS das ausgewälte Buch zu Merkliste hinzufügen soll. Bei Hauptmenü, Verkauf, Bestellungen und Merkliste wurde die Überschrift übernommen (zur Einheitlichkeit) und gegebenenfalls noch Butons in der Kopfleiste hinzugefügt. Unter Bestellungen sollte man in Zukunft alle bekauften Bücher sehen können (funktion mit JS). 
                     Erstellung von "Ausfüllen.html". Das soll eine Art Formular sein, welces der User ausfüllt, um Bücher hochzuladen, die er verkaufen will. Gestalltung ist noch nicht fertig und die eigentliche Funkktion des Formulars muss dann mit JS gemacht werden.
                     Ausfüllen.html wurde auch responsiv gemacht.
-                    
+
+(Erik) 15.12.2026   Hinzufügen eines Buttons in der Bibliothek.html, der er ermöglich jedezeit wieder nach ganz Oben der Seite zu springen.
