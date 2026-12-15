@@ -17,7 +17,6 @@ a {
     text-decoration: none;
 }
 
-
 .kopfzeile {
     grid-area: kopf;
 
@@ -42,6 +41,7 @@ a {
     color: #142D4E;
     padding: 14px;
     margin-left: 10px;
+    border-radius: 5px;
 }
 
 .kopfzeile a:hover {

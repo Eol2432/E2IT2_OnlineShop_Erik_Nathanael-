@@ -107,3 +107,4 @@
                     Erstellung von "Ausfüllen.html". Das soll eine Art Formular sein, welces der User ausfüllt, um Bücher hochzuladen, die er verkaufen will. Gestalltung ist noch nicht fertig und die eigentliche Funkktion des Formulars muss dann mit JS gemacht werden.
                     Ausfüllen.html wurde auch responsiv gemacht.
                     
+(Nathi) 15.12.2026 Design ein wenig angepasst.
