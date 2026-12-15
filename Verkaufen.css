@@ -45,6 +45,7 @@ main{
     text-decoration: none;
     padding: 14px 20px;
     font-size: 16px;
+    border-radius: 5px;
 }
 
 .kopf-links a:hover {

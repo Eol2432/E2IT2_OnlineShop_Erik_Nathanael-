@@ -108,3 +108,5 @@
                     Ausfüllen.html wurde auch responsiv gemacht.
 
 (Erik) 15.12.2026   Hinzufügen eines Buttons in der Bibliothek.html, der er ermöglich jedezeit wieder nach ganz Oben der Seite zu springen.
+                    
+(Nathi) 15.12.2026 Design ein wenig angepasst.
