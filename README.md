@@ -118,4 +118,5 @@
 
 (Erik)  19.12.2026  Vollständige gestalltung von Bestellungen und Merkliste. Der Anzeigen wurden aus Warenkorb und Verkauf wiederverwendet 
                     (aus Designgründen/Einheitlichkeit). Wurden dann angepasst (z.B. in der Anzeige und Responsivität der Seite).
-                      
+
+(Nathi) 19.12.2026 Erstellung und Gestaltung von registrierung.html und registrierung.css.                
