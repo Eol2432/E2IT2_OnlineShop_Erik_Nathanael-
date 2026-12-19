@@ -112,3 +112,10 @@
 (Nathi) 15.12.2026  Design ein wenig angepasst.
 
 (Erik)  16.12.2026  Der Fragebogen in Ausfüllen.html und Ausfüllen.css wurde gestalltet.
+
+(Erik)  18.12.2026  Vollständige gestalltung von Verkaufen.html und Verkaufen.css. Der Anzeigen wurden aus Warenkorb.html und .css wiederverwendet 
+                    (aus Designgründen/Einheitlichkeit). Wurden dann angepasst (z.B. in der Anzeige und Responsivität der Seite). 
+
+(Erik)  19.12.2026  Vollständige gestalltung von Bestellungen und Merkliste. Der Anzeigen wurden aus Warenkorb und Verkauf wiederverwendet 
+                    (aus Designgründen/Einheitlichkeit). Wurden dann angepasst (z.B. in der Anzeige und Responsivität der Seite).
+                      
