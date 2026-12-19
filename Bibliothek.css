@@ -7,14 +7,40 @@
     height: 56.36px;
 }
 
-.Über {
-    grid-area: titel;
-    text-align: center;
+.kopfzeile {
+    box-sizing: border-box;
+    background-color: #142D4E;
     color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    min-height: 90px;
 }
 
-.header h1 {
+.kopfzeile h1 {
     margin: 0;
+    font-size: 32px;
+}
+
+.kopf-links {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.kopf-links a {
+    background-color: #D6C6A5;
+    color: #142D4E;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.kopf-links a:hover {
+    background-color: #FFD166;
 }
 
 body {
@@ -208,5 +234,25 @@ body {
     .jump,
     .kategorien {
         width: auto;
+    }
+}
+
+@media (max-width: 30em) {
+
+    .kopfzeile {
+        flex-direction: column;
+        gap: 0.8em;
+        padding: 1em;
+    }
+
+    .kopf-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .kopf-links a {
+        box-sizing: border-box;
+        text-align: center;
+        width: 100%;
     }
 }

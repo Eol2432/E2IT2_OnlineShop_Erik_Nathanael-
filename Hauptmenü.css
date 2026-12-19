@@ -101,6 +101,64 @@ a {
     padding: 24.0px;
 }
 
+/* Registrierungs-Pop-up */
+
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.popup:target {
+    display: flex;
+}
+
+.popup-inhalt {
+    background-color: white;
+    width: 450px;
+    max-width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.popup-inhalt h2 {
+    background-color: #142D4E;
+    color: white;
+    padding: 15px;
+    margin-top: 0;
+    border-radius: 5px;
+}
+
+.popup-inhalt p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.erfolg-symbol {
+    font-size: 60px;
+    color: #2E8B57;
+}
+
+.popup-inhalt a {
+    display: inline-block;
+    background-color: #142D4E;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.popup-inhalt a:hover {
+    background-color: #FFD166;
+    color: #142D4E;
+}
+
 @media (max-width: 40em) {
     .section {
         grid-template-columns: repeat(2, minmax(0, 1fr));
