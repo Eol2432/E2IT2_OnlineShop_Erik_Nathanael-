@@ -191,29 +191,6 @@ main {
 }
 
 
-
-@media (max-width: 30em) {
-
-    .kopfzeile {
-        flex-direction: column;
-        gap: 0.8em;
-        padding: 1em;
-    }
-
-    .kopf-links {
-        flex-direction: column;
-        width: 100%;
-    }
-
-    .kopf-links a {
-        text-align: center;
-        width: 100%;
-    }
-
-
-}
-
-
 @media (max-width: 40em) {
 
     .kopfzeile {
