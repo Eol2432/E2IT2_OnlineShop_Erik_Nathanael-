@@ -84,7 +84,7 @@ h2{
     line-height: 1;
     color: #142D4E;
     cursor: pointer;
-    transition: transform 0.15s, color 0.15s;
+    
 }
 
 @media (max-width: 40em) {
