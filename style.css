@@ -166,15 +166,10 @@ main {
     text-align: center;
     padding: 20px;
     border-radius: 10px;
-    width: auto;
 }
 
 .vorteil span {
     font-size: 35px;
-}
-
-.vorteil h3 {
-    color: #142D4E;
 }
 
 .vorteil p {
@@ -214,7 +209,6 @@ main {
 
     display: grid;
     grid-template-columns: 1fr auto;
-    justify-content: space-between;
     align-items: center;
 
     background-color: #F5E9D5;
@@ -250,10 +244,6 @@ main {
     width: 100%;
 }
 
-.informationen h2 {
-    color: #142D4E;
-}
-
 .informationen p {
     line-height: 1.5;
 }
@@ -284,10 +274,6 @@ main {
 
 .service span {
     font-size: 35px;
-}
-
-.service h3 {
-    color: #142D4E;
 }
 
 footer {

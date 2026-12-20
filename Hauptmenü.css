@@ -101,8 +101,6 @@ a {
     padding: 24.0px;
 }
 
-/* Registrierungs-Pop-up */
-
 .popup {
     display: none;
     position: fixed;
@@ -110,7 +108,6 @@ a {
     background-color: rgba(0, 0, 0, 0.6);
     justify-content: center;
     align-items: center;
-    z-index: 1000;
     padding: 20px;
 }
 

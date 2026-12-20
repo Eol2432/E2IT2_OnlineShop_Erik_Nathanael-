@@ -10,7 +10,6 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 1em;
     box-sizing: border-box;
 }
 
@@ -36,15 +35,6 @@ main {
     align-content: start;
 }
 
-.Login .kopf {
-    grid-area: kopf;
-}
-
-.Login .inhalt {
-    grid-area: inhalt;
-    min-width: 0;
-}
-
 .Login .Registrieren {
     grid-area: registrieren;
     display: grid;
@@ -58,10 +48,6 @@ main {
 
 .Login .Registrieren a {
     justify-self: center;
-}
-
-.Login .fuss {
-    grid-area: fuss;
 }
 
 .Login h1 {
@@ -90,7 +76,6 @@ main {
 .Login .input-box input {
     padding: 10px;
     width: 100%;
-    min-width: 0;
     box-sizing: border-box;
     border: 1px solid #142D4E;
     border-radius: 5px;
@@ -141,7 +126,6 @@ main {
 .Login a.kleiner-link:hover {
     text-decoration: underline;
 }
-
 
 @media (max-width: 50em) {
 

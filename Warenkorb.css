@@ -228,11 +228,6 @@ main {
     flex-wrap: wrap;
 }
 
-.service div {
-    flex: 1;
-    min-width: 200px;
-}
-
 .service span {
     font-size: 30px;
 }
