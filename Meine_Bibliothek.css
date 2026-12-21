@@ -30,10 +30,6 @@ main{
     font-size: 32px;
 }
 
-.geschenk {
-    font-size: 35px;
-}
-
 .kopf-links {
     display: flex;
     gap: 14px;
@@ -52,8 +48,6 @@ main{
 .kopf-links a:hover {
     background-color: #FFD166;
 }
-
-
 
 main {
     gap: 25px;
@@ -108,27 +102,8 @@ main {
     color: #666666;
 }
 
-.verfuegbar {
-    color: green;
-    font-weight: bold;
-}
-
 .buch-preis {
     font-weight: bold;
-}
-
-.buch-menge {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.buch-menge input {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #142D4E;
-    border-radius: 5px;
-    font-size: 16px;
 }
 
 .entfernen {
