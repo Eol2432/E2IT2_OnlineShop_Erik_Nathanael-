@@ -35,6 +35,18 @@ main {
     align-content: start;
 }
 
+.Login .kopf {
+    grid-area: kopf;
+}
+
+.Login .inhalt {
+    grid-area: inhalt;
+}
+
+.Login .fuss {
+    grid-area: fuss;
+}
+
 .Login .Registrieren {
     grid-area: registrieren;
     display: grid;
@@ -60,7 +72,6 @@ main {
 }
 
 .Login p {
-    padding-left: 0;
     font-size: 20px;
 }
 
